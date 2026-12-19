@@ -6,15 +6,5 @@
 
 Онлайн-магазин электроники. 8 сущностей: customers, categories, suppliers, products, orders, order_items, payments, reviews.
 
-## ER-диаграмма
-
-```mermaid
-erDiagram
-    CUSTOMERS ||--o{ ORDERS : places
-    ORDERS ||--o{ ORDER_ITEMS : contains
-    PRODUCTS ||--o{ ORDER_ITEMS : included_in
-    CATEGORIES ||--o{ PRODUCTS : classifies
-    SUPPLIERS ||--o{ PRODUCTS : supplies
-    ORDERS ||--|| PAYMENTS : has
-    CUSTOMERS ||--o{ REVIEWS : writes
-    PRODUCTS ||--o{ REVIEWS : receives
+# ER - Диаграмма
+<img width="4784" height="3964" alt="er диаграмма" src="https://github.com/user-attachments/assets/5a9cef4d-9c0c-4e06-a484-1be52d5e3643" />
